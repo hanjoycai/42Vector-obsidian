@@ -11,10 +11,14 @@
             "id": "277b372ec4e909fe",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "内容工厂/CLAUDE.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "CLAUDE"
             }
           }
         ]
@@ -205,8 +209,12 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "935a80d984f68721",
+  "active": "277b372ec4e909fe",
   "lastOpenFiles": [
+    "内容工厂/00-系统/生产流程.md",
+    "内容工厂/00-系统/平台路由表.md",
+    "内容工厂/00-系统/模板/复盘卡.md",
+    "内容生产系统/01-内容生产/选题管理/assets/00-选题记录/https--42notion.oss-cn-shenzhen.aliyuncs.com-book-%E4%BB%8E%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BC%80%E5%A7%8B.webp",
     "内容工厂/CLAUDE.md",
     "内容工厂/05-已发布/README.md",
     "内容工厂/04-生产线/README.md",
@@ -225,10 +233,7 @@
     "内容工厂/01-选题/00-灵感收集箱.md",
     "内容工厂/00-系统/SOURCE_OF_TRUTH.md",
     "内容工厂/00-系统/模板/风格蒸馏工程说明.md",
-    "内容工厂/00-系统/模板/复盘卡.md",
     "内容工厂/00-系统/模板/选题卡.md",
-    "内容工厂/00-系统/平台路由表.md",
-    "内容工厂/00-系统/生产流程.md",
     "内容工厂/06-数据复盘/复盘笔记",
     "内容工厂/05-已发布/抖音",
     "内容工厂/05-已发布/小红书",
@@ -244,14 +249,12 @@
     "内容生产系统/01-内容生产/选题管理/01-选题库.md",
     "内容生产系统/AGENTS.md",
     "AaaS 验证平台/AaaS-PRD.md",
-    "微信语料库/语言即世界/2026-05-10_独家对话姚顺宇：请允许我小疯一下__22474849.md",
     "AaaS 验证平台/assets/figma-103-workload-pack-delivery.png",
     "AaaS 验证平台/assets/figma-102-workload-pack-import.png",
     "AaaS 验证平台/assets/figma-101-workload-pack-create.png",
     "AaaS 验证平台/assets/figma-100-workload-pack-list.png",
     "AaaS 验证平台/assets/figma-67-multimodal-assets.png",
     "AaaS 验证平台/assets/figma-66-agent-knowledge.png",
-    "AaaS 验证平台/diagram-聚合路径全景图.png",
-    "AaaS 验证平台/diagram-三层嵌套聚合示意图.png"
+    "AaaS 验证平台/diagram-聚合路径全景图.png"
   ]
 }
