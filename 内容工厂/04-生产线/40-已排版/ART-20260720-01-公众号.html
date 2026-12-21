@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAIC白逛了？普通人记住3个信号就够</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f4ef;
+      --panel: #fffdf7;
+      --ink: #1f1f1f;
+      --muted: #5f5a52;
+      --border: #ddd6c7;
+      --warn: #8c5c00;
+      --error: #9b1c1c;
+      --info: #1f5d8a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Noto Serif SC", serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #efede5 0%, #f9f7f1 100%);
+    }
+    .shell {
+      display: grid;
+      grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px;
+      min-height: 100vh;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 12px 32px rgba(59, 43, 17, 0.08);
+    }
+    h1, h2, h3 { margin: 0 0 12px; }
+    h1 { font-size: 24px; }
+    h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-top: 24px; }
+    .meta-row { margin-bottom: 14px; }
+    .meta-label { font-size: 12px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.08em; }
+    .meta-value { font-size: 16px; margin-top: 4px; word-break: break-word; }
+    .meta-source { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+      background: #fbf8f0;
+    }
+    .check {
+      border-left: 4px solid var(--border);
+      padding: 10px 12px;
+      background: #fcfaf4;
+      margin-bottom: 10px;
+      border-radius: 8px;
+    }
+    .check.warn { border-color: var(--warn); }
+    .check.error { border-color: var(--error); }
+    .check.info { border-color: var(--info); }
+    .check-code { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    .article-shell {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 16px 40px rgba(40, 33, 18, 0.10);
+    }
+    .banner {
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 18px;
+      background: #faf6ec;
+      color: var(--muted);
+    }
+    pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      background: #f6f3eb;
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      overflow: auto;
+    }
+    @media (max-width: 960px) {
+      .shell { grid-template-columns: 1fr; }
+      .article-shell { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="panel">
+      <h1>Publish Preview</h1>
+      <div class="meta-source">/tmp/waic_gzh.md</div>
+
+      <h2>Resolved Metadata</h2>
+      <div class="meta-row">
+        <div class="meta-label">Title</div>
+        <div class="meta-value">WAIC白逛了？普通人记住3个信号就够</div>
+        <div class="meta-source">markdown.heading · 19 / 32</div>
+      </div>
+      <div class="meta-row">
+        <div class="meta-label">Author</div>
+        <div class="meta-value">—</div>
+        <div class="meta-source">fallback.empty · 0 / 16</div>
+      </div>
+      <div class="meta-row">
+        <div class="meta-label">Digest</div>
+        <div class="meta-value">—</div>
+        <div class="meta-source">fallback.empty · 0 / 128</div>
+      </div>
+
+      <h2>Context</h2>
+      <span class="pill">mode: api</span>
+      <span class="pill">theme: default</span>
+      <span class="pill">font: medium</span>
+      <span class="pill">background: none</span>
+      <span class="pill">preview: degraded</span>
+
+      <h2>Structure</h2>
+      <div class="meta-row">
+        <div class="meta-label">Body H1</div>
+        <div class="meta-value">WAIC白逛了？普通人记住3个信号就够</div>
+      </div>
+      <div class="meta-row">
+        <div class="meta-label">Images</div>
+        <div class="meta-value">0 total · 0 local · 0 remote · 0 ai</div>
+      </div>
+
+      <h2>Checks</h2>
+      
+        
+          <div class="check warn">
+            <div class="check-code">warn · DUPLICATE_H1</div>
+            <div>Body H1 matches the final article title</div>
+            <div class="meta-source">remove the body H1 or change the final title</div>
+          </div>
+        
+          <div class="check error">
+            <div class="check-code">error · MISSING_API_KEY</div>
+            <div>API mode requires MD2WECHAT_API_KEY</div>
+            <div class="meta-source">set MD2WECHAT_API_KEY or switch to --mode ai</div>
+          </div>
+        
+      
+    </aside>
+
+    <main class="panel">
+      <div class="article-shell">
+        
+          <div class="banner">Preview degraded: exact HTML could not be rendered in the current environment.</div>
+        
+        
+          <div class="banner">Render error: MISSING_API_KEY: API key is required for API mode</div>
+        
+        
+          <h1 style="margin-bottom:12px;">WAIC白逛了？普通人记住3个信号就够</h1>
+          
+          
+          <h2 style="margin-top:24px;">Markdown Body</h2>
+          <pre># WAIC白逛了？普通人记住3个信号就够
+
+&gt; 语言的边界，即世界的边界。
+&gt; —— 维特根斯坦
+
+上周五开始，你的朋友圈大概率被同一场大会刷屏了。
+
+WAIC，上海，十万平方米展馆，三百多款全球首发，一百多个国家的代表。
+
+有机器人给自己插枪充电，有机器人累到当场宕机。华为的千卡超节点真机、全球第一台 AI 智能体手机，都挤在这十万平米里首秀。
+
+热闹得像一场科技庙会。
+
+但那几天传播最广的一篇文章，标题跟新品没什么关系。它叫：《逛完WAIC，发现大家都在认真赚钱》。
+
+这是个有意思的错位：台上在发布，台下在找变现。
+
+那么，一个没去现场、隔着屏幕看热闹的普通人，该从这场大会里看什么？
+
+不是新品。是信号——那些发布会热度退了之后，还会持续改变你处境的东西。
+
+先说一段重要的废话：我没有内幕，不荐股，也不预测哪家公司赢。以下三个信号，是我从几十篇现场报道里筛出来的脚手架——供你踩踏，以及拆除。
+
+**一、生产力的最小单元，正在换人**
+
+阶跃董事长印奇在主论坛讲了一个判断，我认为是全场最值钱的一句话：
+
+&gt; Agent 肯定会成为未来生产力的最小单元。
+
+什么意思？
+
+过去几十年，一个组织里最小的执行单元，是一个人，或者一个岗位。
+
+软件再强，也只是工具。Excel 很强，Photoshop 很强，但真正理解目标、拆解任务、检查结果的，始终是人。
+
+印奇打了个比方：过去的软件像车床和传送带，每台机器只处理一个步骤，需要工人在中间衔接；Agent 更像一个独立接活的工作站——原料交给它，它自己安排步骤、处理问题、交付结果。
+
+同一场大会上，PPIO 的姚欣说了另一句对仗的话：「Agent 时代最重要的变化，就是云的第一客户从人变成了 Agent。」
+
+连云计算都开始为 Agent 重新设计了，你大概能感觉到这件事的分量。
+
+去年，大厂们还在争聊天入口；今年，争的已经是 Agent 入口。
+
+**当生产的最小单元从「岗位」变成「Agent」，人的新位置不是操作工，而是包工头。**
+
+未来简历上最值钱的一行，也许会写成：「独立调度过多少个 Agent，交付过什么」。
+
+这个信号的入场动作很便宜：每周挑一件完整的小事——一份调研、一个网页、一次数据整理——让 Agent 独立跑完全程，你只验收。
+
+从「用 AI 回答问题」到「给 Agent 派活」，隔着的只是一个习惯。技术上，今天就能开始。
+
+**二、智能的价格，正在坍塌**
+
+先交代一个数字：token 调用量，两年涨了超过 1400 倍。
+
+说实话，这个数我只敢半信——它出自大会披露的口径，我没有能力复核。但另一笔账是公开的，可以现场算。
+
+PPIO 一家公司，日均 token 调用量是 1.2 万亿。一个人一天说的话，大约两万字，折成 token 不到三万。
+
+1.2 万亿除以三万，等于 4000 万。
+
+也就是说，仅这一家云厂，每天流过的智能，相当于 4000 万个人不停说一整天话。而它只是行业里的一家。
+
+需求涨成这样，价格呢？反而在跳水。
+
+同一场发布里：混合模型调度把智能水平做到接近头部模型，成本压到七分之一；Agent 沙箱的综合成本，比同类降了 90%。
+
+大洋对岸有个更具体的注脚：美国犹他州刚批了第一家 AI 原生律所，审一份商业合同，117 美元，24 小时交付，持证律师签字担责。
+
+这类活过去的报价，通常以千美元计。
+
+**智能正在从奢侈品，变成水电煤。**
+
+这对普通人意味着什么？意味着「雇不起」这个理由，正在批量失效。
+
+你脑子里那件「想做但请不起人」的事——需要一个调研员、一个设计师、一个程序员才能启动的事——值得重新算一遍账了。
+
+过去它的启动成本是三份工资，现在可能是三个订阅。
+
+单人公司这个词，前几年听着像鸡汤。放在这条价格曲线上看，它只是一个迟早的算术结果。
+
+**三、AI 走下展台，走进岗位**
+
+这届 WAIC 被反复提到的一个词，是「真上岗」。
+
+物流机器人不再表演跳舞，在现场真干活；智元的人形机器人感知到电量不足，自己走过去插枪充电——具身智能补上了「自我维护」这个闭环；瑞幸把 AI 铺进了三万家门店的运营。
+
+行业预计，今年人形机器人整机产量会超过十万台。
+
+看到这里，正常人的第一反应是焦虑：轮到我了吗？
+
+反过来想，这个信号其实给了你一张地图。
+
+你的工作，可以拆成两部分：**能写成说明书的部分，和写不成说明书的部分。**
+
+前者——流程、规则、重复判断——是 AI 先接管的；后者——责任、审美、跨界判断、说服一个具体的人——溢价正在上升。
+
+那家 AI 律所最诚实：AI 干活，但签字担责的，还是持证律师。
+
+责任，暂时无法外包。
+
+这个信号的入场动作也很便宜：今晚花二十分钟，把你的岗位拆开，列出「可说明书化」的部分。
+
+列完你就知道，该把自己往哪一半挪。
+
+**四**
+
+如果用一句话概括这篇：
+
+**十万平米的大会，浓缩成三个「入场位」——学会给 Agent 派活，重算你雇不起的那件事，把自己挪向说明书写不出的那一半。**
+
+所谓「入场位」，是指一个趋势里，普通人真正站得进去的位置。不是风口，风口是资本的词；入场位是打工人的词。
+
+三个都不难，难的是它们都要求你动手，而看发布会不要求。
+
+回到开头维特根斯坦那句话：语言的边界，即世界的边界。
+
+印奇在演讲里提到，AI 这些年所有的里程碑都和语言有关——先学会了人的语言，又学会了机器的语言（代码），于是拿到了进入两个世界的钥匙。
+
+这一次，新语言不是让你从头学的，是让你雇的。
+
+你的世界边界会不会因此变宽，取决于接下来几个月，你是继续围观，还是先干为敬。
+
+（完）</pre>
+        
+      </div>
+    </main>
+  </div>
+</body>
+</html>
